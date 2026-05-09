@@ -1,0 +1,133 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+
+a{
+    text-decoration: none;
+
+}
+
+/* hero section */
+
+.hero-section{
+background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(../images/wallpaperflare.com_wallpaper.jpg);
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+ .btn{
+    transition: transform 0.3s ease;
+}
+ .btn:hover{
+    transform:scale(1.1);
+} 
+
+.card-img {
+    position: relative;
+    height: 500px; 
+    width: 100%;
+}
+
+
+
+.card-img img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    transition: 0.5s ease;
+}
+.card-img:hover .overlay{
+    opacity: 1;
+}
+
+.overlay .btn{
+    font-size: 0.9rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.rounded-4 {
+    border-radius: 1.5rem !important;
+}
+
+.text-truncate-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+
+/* comics */
+
+.comics .card {
+    transition: transform 0.3s ease;
+}
+.comics .card:hover {
+    transform: translateY(-10px) scale(.95);
+}
+
+/* gener */
+.genre .card {
+    transition: transform 0.3s ease; 
+    cursor: pointer;
+}
+
+.genre .card:hover {
+
+    transform: translatex(5px);
+  
+}
+   
+/* find us */
+.find-us{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(../images/bookcase.jpg);
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+    
+}
+
+footer li a:hover{
+    color: black !important;
+}
+
+/* Scroll Reveal */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.6s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+#backToTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    z-index: 1000;
+    /* الحالة الابتدائية */
+    display: none; /* أو opacity: 0 مع transition */
+    background-color: #7c4dff;
+    border: none;
+}
